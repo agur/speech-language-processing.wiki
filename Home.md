@@ -1,3 +1,9 @@
+** Table of contents **
+
+			* [Speech Recognition (SR) - Deep Learning](#speech-recognition-sr---deep-learning)
+
+
+
 #### Speech Recognition (SR) - Deep Learning
 
   - Google, Apple, Microsoft, Amazon and Baidu all race each other, fun for users, and
